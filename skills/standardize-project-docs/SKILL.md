@@ -1,6 +1,6 @@
 ---
 name: standardize-project-docs
-description: "Establish a consistent project documentation system: readable tracked-item IDs, one authoritative register per item, document roles, transitions from analysis to current baselines, feedback provenance, archives, and writing checks. Use when creating documentation conventions for a new area or reconciling conflicting registers and references. Do not use for the business content of one requirement or design document, or to impose a module-specific file template."
+description: "Establish a consistent project documentation system: readable tracked-item IDs, one authoritative register per item, document roles, transitions from analysis to current baselines, feedback provenance, archives, and writing checks. Use when setting documentation conventions, organizing local test plans and evidence, or reconciling registers and references. Do not use for the business content of one requirement or design document, or to impose a module-specific file template."
 ---
 
 # Standardize Project Docs
@@ -19,6 +19,12 @@ description: "Establish a consistent project documentation system: readable trac
 | 旧方案和讨论过程 | 标明冻结时间及后继入口的归档 | 旧号可查，不再更新当前状态 |
 
 一项事实只有一个当前权威位置。导航、黑板和汇总可以显示状态，但要指向登记处，不能各自维护另一份可独立修改的结论或统计。建立新文档前明确它服务谁、何时阅读、与现有文档的职责差别；答不清时沿用现有文档。
+
+## 本地测试资料的归属
+
+用户约定资料仅在本机保留时，把测试方案、测试报告和证据集中在所属需求或独立版本下的同一目录。方案写范围、预期与核对依据，报告写实际结果、差异和当前进度，截图等证据按轮次放在下级目录。文件名和目录内编号沿用已确认约定，保持与需求、设计文档的编号及正式事项编号各自独立。需共享或正式交付的测试文档沿用项目的发布和版本管理规则。
+
+迁移时以用户最终确认的位置为准，一起迁移方案、报告和证据，同步需求或版本索引、相对链接及 Git 忽略边界。公开索引可注明本地资料的相对路径，保证未取得本地资料的副本也能正常阅读。结束前核对证据齐全、链接仍可用且预期的本地文件都命中忽略规则。
 
 ## 正式编号：统一格式与可扩展码表
 

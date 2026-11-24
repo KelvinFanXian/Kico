@@ -1,6 +1,6 @@
 ---
 name: evolve-design-docs
-description: "Create, review, restructure, and continuously evolve human-readable requirement and software-design documentation. Use when analyzing a business domain, building an ER-first requirement model, choosing Mermaid views, organizing requirement and design documents, or updating an existing design without accumulating process noise. Do not use for implementation logs, ordinary code comments, or one-off status reports."
+description: "Create, review, restructure, and continuously evolve human-readable requirement and software-design documentation. Use when analyzing a business domain, mapping business hierarchies, building conceptual and logical ER models, choosing Mermaid views, organizing requirement and design documents, or updating an existing design without accumulating process noise. Do not use for implementation logs, ordinary code comments, or one-off status reports."
 ---
 
 # Evolve Design Docs
@@ -23,7 +23,7 @@ description: "Create, review, restructure, and continuously evolve human-readabl
 按认知依赖推进，不按 AI 能生成多少内容推进：
 
 1. **来源与边界**：说明目标、范围、事实来源及不做什么。
-2. **术语与概念 ER**：统一概念，识别业务对象、关系、所有权和生命周期。
+2. **术语与业务结构**：统一概念，识别业务对象、归属和生命周期。遇到多级归属或跨链路绑定，先用 Mermaid 画出业务层级，再用概念 ER 明确对象关系。
 3. **核心规则**：写清状态、约束、不变量、异常和最小待确认问题。
 4. **逻辑设计**：形成逻辑 ER、关键字段职责、唯一性、引用关系和历史策略。
 5. **行为设计**：按需要补流程图、状态图和时序图。
@@ -55,12 +55,16 @@ description: "Create, review, restructure, and continuously evolve human-readabl
 
 一张图只回答一个主问题：
 
-- 概念 ER：业务上有什么，以及彼此如何关联。
-- 逻辑 ER：系统如何保存这些对象。
+- 业务层级结构图：业务对象按什么层级归属或分组，跨链路怎样匹配、引用或绑定。
+- 概念 ER：哪些业务对象有自身身份，它们如何关联。
+- 逻辑 ER：系统怎样保存对象、字段和关联。
+- 页面交互层次图：各端从哪里进入，页面、步骤和详情怎样展开和返回。
 - 流程图：谁在什么条件下做什么。
 - 状态图：对象允许怎样变化。
 - 时序图：多个组件如何按时间协作。
 - 依赖图：模块边界和影响方向。
+
+表结构中没有独立记录的业务分组也可以在层级图中显式表达。例如，在版本下按业务维度划分执行范围，再展开各项配置。用线型或标签区分归属、分组与运行时绑定。是否新增实体或表，仍由业务身份、生命周期和存储设计决定。
 
 图前用一句话说明结论，图后只补图中无法表达的约束、例外和理由。避免把同一信息再完整复制为图、表格和长文三份。
 
