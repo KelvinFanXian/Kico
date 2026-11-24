@@ -90,7 +90,7 @@
 - 面对陌生技术方案、无法独立核验 AI 结论或担心 AI 自由发挥时，使用 `skills/bridge-ai-knowledge-gaps/SKILL.md`，把结论转成有证据、可理解、可逐步验证的决策。
 - 功能主体完成后进入本地联调、需要保持前后端随时可用并连续修复缺陷时，使用 `skills/run-local-debug-loop/SKILL.md`，建立运行基线、可用性检查、缺陷队列和“修复后由用户验证”的闭环。
 - 页面较多、角色较多或需要逐页记录人工验收进度时，使用 `skills/track-manual-ui-acceptance/SKILL.md`，按模块分组、组内由易到难，提供真实入口，分开人工验收与 AI 走查结果。
-- AI 驱动真实浏览器走查时，出现等页面或等工具而停住、反复重试空转、操作是否生效不明时，使用 `skills/run-ai-ui-walkthrough/SKILL.md`：为等待设完成信号与退出条件，区分页面未就绪和工具阻塞，核对真实状态后继续或报告受阻。
+- AI 驱动真实浏览器走查、逐页核对原型或核算页面覆盖进度时，使用 `skills/run-ai-ui-walkthrough/SKILL.md`。用代表性任务探明页面范围，随走查校正清单、按证据更新进度。遇到等待卡顿时查实际状态，再继续或报告受阻。
 - AI 已完成 UI 走查，但开发人员还需要理解业务流程并亲自验收代表性场景时，使用 `skills/ai-guided-walkthrough/SKILL.md`，从真实走查证据交接到逐场景引导，区分 AI 已验与人工已验，并核对业务预期本身。
 - 接手陌生项目并被要求尽快启动、编译或进入首个可观察页面时，使用 `skills/start-unfamiliar-project-fast/SKILL.md`，先做环境预检和批量诊断，再用最低成本探针逐级验证。
 - 评审国内企业审批、OA/BPM 的需求或原型，尤其需要识别概念混维、低代码痕迹和无真实场景的平台功能时，使用 `skills/review-enterprise-workflow-design/SKILL.md`。

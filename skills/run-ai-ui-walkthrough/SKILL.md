@@ -1,11 +1,11 @@
 ---
 name: run-ai-ui-walkthrough
-description: Keep AI-driven browser walkthroughs moving when an agent stalls on page readiness, a browser tool call, or repeated UI actions. Use during real-browser verification to bound waits, inspect actual state, and report blocked steps without mistaking automation failures for product defects.
+description: Run real-browser UI walkthroughs and prototype comparisons. Use to discover and revise coverage across pages, roles, or states, report evidence-backed progress, or recover from stalled UI actions without confusing tool failures with product defects.
 ---
 
 # Run AI UI Walkthrough
 
-核心问题是 Agent 在“等页面”或“等工具”时停住，不再推进。**每次等待都应有完成信号和退出条件；到时未满足，就检查状态、换路径或报告受阻，不静默续等。** 点击、键入、弹层等技巧只服务于这个判断。
+走查范围由真实入口和可观察的界面决定，进度由逐项证据决定。**每次等待都应有完成信号和退出条件；到时未满足，就检查状态、换路径或报告受阻。**
 
 ```mermaid
 flowchart LR
@@ -17,6 +17,12 @@ flowchart LR
     D -->|未返回| G[按工具能力取消或等待其超时]
     G --> H[报告工具阻塞；不宣称页面已验]
 ```
+
+## 多页面原型核对
+
+- **用一条代表性任务先探路。** 主动打开项目的权威原型，从实际入口沿一个已有业务对象走到详情，再回到列表。多端共享业务对象时，可用同一对象校对入口和结果。把独立页面、弹窗、可独立核查的页签列为初始清单；记录该样本未进入的角色和状态，换合适样本补查。
+- **清单随证据调整。** 走查发现独立界面或需要独立判断的内容，就增列或拆分并保留旧编号，记录前后分母、原因和证据。同一界面的状态分支可以记在同一项下。例：批次详情在原型上同时展示实物明细和操作记录，实际走查发现操作记录有独立页签，可以拆成两个对照项；实际另有原配置页签时，按设计记补充核对，避免把实际独有内容塞进原型覆盖率。
+- **有原型和实际证据才累计分子。** 逐项登记入口、证据与结论；可复用版本和状态明确的实测截图。完成对照但仍有差异，可以记已核对并另记差异状态。仅功能跑通、仅看原型、截图缺少关键内容或样本无法到达的，仍待核对。分别报告各端已核对数／当前分母、待核对项与变化原因。功能复验和人工验收各用自己的证据。
 
 ## 等待什么，何时退出
 
