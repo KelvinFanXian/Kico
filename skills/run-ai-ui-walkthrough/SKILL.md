@@ -1,6 +1,6 @@
 ---
 name: run-ai-ui-walkthrough
-description: Run real-browser UI walkthroughs and prototype comparisons. Use to discover and revise coverage across pages, roles, or states, report evidence-backed progress, or recover from stalled UI actions without confusing tool failures with product defects.
+description: Run real-browser UI walkthroughs and prototype comparisons. Use to compare interaction semantics, revise coverage across pages, roles, or states, report evidence-backed progress, or recover from stalled UI actions without confusing tool failures with product defects.
 ---
 
 # Run AI UI Walkthrough
@@ -23,6 +23,11 @@ flowchart LR
 - **用一条代表性任务先探路。** 主动打开项目的权威原型，从实际入口沿一个已有业务对象走到详情，再回到列表。多端共享业务对象时，可用同一对象校对入口和结果。把独立页面、弹窗、可独立核查的页签列为初始清单；记录该样本未进入的角色和状态，换合适样本补查。
 - **清单随证据调整。** 走查发现独立界面或需要独立判断的内容，就增列或拆分并保留旧编号，记录前后分母、原因和证据。同一界面的状态分支可以记在同一项下。例：批次详情在原型上同时展示实物明细和操作记录，实际走查发现操作记录有独立页签，可以拆成两个对照项；实际另有原配置页签时，按设计记补充核对，避免把实际独有内容塞进原型覆盖率。
 - **有原型和实际证据才累计分子。** 逐项登记入口、证据与结论；可复用版本和状态明确的实测截图。完成对照但仍有差异，可以记已核对并另记差异状态。仅功能跑通、仅看原型、截图缺少关键内容或样本无法到达的，仍待核对。分别报告各端已核对数／当前分母、待核对项与变化原因。功能复验和人工验收各用自己的证据。
+
+### 判断原型交互是否等价
+
+- 同一角色、同一状态下，对照入口去向、可见数据范围、权限、业务状态变化和未保存退出保护。确认业务语义一致、原型已获确认且本轮可以整改时，优先采用原型交互并复用现有组件。例如两个返回入口回到同一工作台，各区块仍可直接访问，只有滚动落点不同，可以收敛成一个返回入口。若入口分别查询当前范围与跨范围记录，则保留这项区分。
+- 截图质疑某个字段的显示时，用易读的代表性样本分辨固定文字、业务值和版式，按用户确认的对象调整。例如用户只要去掉值前的字段名，就保留实际值。
 
 ## 等待什么，何时退出
 
