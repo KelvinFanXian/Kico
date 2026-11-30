@@ -87,7 +87,7 @@
 
 ## 仓库 Skill 路由
 
-- 面对陌生技术方案、无法独立核验 AI 结论或担心 AI 自由发挥时，使用 `skills/bridge-ai-knowledge-gaps/SKILL.md`，把结论转成有证据、可理解、可逐步验证的决策。
+- 解释陌生技术方案、核验 AI 结论，或在持续任务中向用户说明阻塞和待决事项时，使用 `skills/bridge-ai-knowledge-gaps/SKILL.md`，从任务目标和具体证据讲到可选方案。
 - 功能主体完成后进入本地联调、需要保持前后端随时可用并连续修复缺陷时，使用 `skills/run-local-debug-loop/SKILL.md`，建立运行基线、可用性检查、缺陷队列和“修复后由用户验证”的闭环。
 - 页面较多、角色较多或需要逐页记录人工验收进度时，使用 `skills/track-manual-ui-acceptance/SKILL.md`，按模块分组、组内由易到难，提供真实入口，分开人工验收与 AI 走查结果。
 - AI 驱动真实浏览器走查、逐页核对原型或核算页面覆盖进度时，使用 `skills/run-ai-ui-walkthrough/SKILL.md`。用代表性任务探明页面范围，随走查校正清单、按证据更新进度。遇到等待卡顿时查实际状态，再继续或报告受阻。

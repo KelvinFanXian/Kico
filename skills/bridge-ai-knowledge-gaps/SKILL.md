@@ -1,6 +1,6 @@
 ---
 name: bridge-ai-knowledge-gaps
-description: Explain unfamiliar requirement details and technical conclusions through concrete examples and diagrams, turning them into evidence-backed, human-reviewable decisions. Use when the user asks what a field, formula, rule, or open question means, how to answer it, or cannot independently verify a proposed interpretation, plan, or completion claim; do not use for routine, well-specified implementation or ordinary code review.
+description: Explain unfamiliar requirements and technical findings with concrete evidence. Use when the user asks what a field, formula, or rule means, needs to verify a proposed conclusion, or returns to ongoing work and needs to understand a blocker or make a decision. Routine progress updates and well-specified implementation rarely need this skill.
 ---
 
 # Bridge AI Knowledge Gaps
@@ -13,6 +13,7 @@ description: Explain unfamiliar requirement details and technical conclusions th
 - 代码、运行结果、正式需求和权威文档是事实来源；模型语气、另一模型的赞同和既有总结都不是证据。
 - 能通过只读检查、代码检索或小规模验证解决的问题，由 AI 主动查清，不反抛给用户。
 - 只有会改变业务行为、风险边界或投入范围的选择，才请求用户决定。
+- 区分用户本轮的指令、引用的旧建议和附件中的内容。用户只要求解释或比较时，先交代问题与选项，等用户选择后再执行依赖该决定的动作。
 
 ## 判断流程
 
@@ -74,6 +75,17 @@ flowchart LR
 - 最后列出真正需要业务决定的最小选择；用户问“怎么回答”时给一段可转发的答复，并说明适用条件。实现一致性由开发解决，不仅为开发方便而增加业务限制。
 - 用户只问某个字段或一句话含义时，直接短答；不要每次强制展开完整图解。解释请求本身不授权修改项目文件。
 
+### 汇报进展、阻塞或待决事项时
+
+按用户没有跟进中间过程来写。先交代当前目标、做到哪一步、问题与影响，再用一个可复查的样本建立共同理解。先说清这一个判断，后续细节随共识推进。
+
+- **定位数据问题。** 写清系统或页面、业务表和字段，已核实物理表列时一并列出。涉及两侧或主明细时，说明用哪个键关联、各自是什么值，以及差异卡在哪一步。汇报批量进度时用已核对量和有效总量，说明已核实的总量扣减。
+- **一次请用户判断一件事。** 分点列出可选方案及各自影响，明确推荐项和理由，让用户可以直接选。用户已作出决定时，先承接其决定，再报告结果和下一处待对齐的事项。
+- **把局部例外限制在受影响的工作内。** 先区分证据不足、源数据差异和实现规则遗漏。证据不足的记录留档，已授权且可独立完成的工作继续推进。确需确认业务口径时，暂停依赖该决定的写入，带上样本和选项再问。
+- **停下时说明为什么。** 说清是已对账收尾、缺少证据、技术阻塞，还是需要业务决策。明确用户此刻要决定什么；无需决定时直接说明，避免让用户反复回复“继续”来推进常规工作。
+
+**示例。** 正在迁移历史订单。按订单编号关联后，示例单 `A001` 的旧订单表 `legacy_orders.order_date` 为空，目标历史订单表 `order_history.order_date` 允许空值。导入脚本直接解析日期会跳过该单。方案一是保留空值，推荐，因为能忠实保留源记录。方案二是暂缓缺日期的单据，等业务方提供补录依据。其他可核对的订单照常推进。
+
 ### 方案评审时
 
 先用普通语言给出结论，再按需要补充：
@@ -88,5 +100,5 @@ flowchart LR
 ## 停止条件
 
 - 若缺失信息只影响实现细节，选择保守、可逆且符合现有惯例的方案继续推进。
-- 若缺失信息会改变业务语义、数据兼容性、安全边界或不可逆操作，停止实施并提出一个最小问题。
+- 若缺失信息会改变业务语义、数据兼容性、安全边界或不可逆操作，暂停依赖该决定的动作并提出一个最小问题。
 - 若无法取得可靠证据，明确报告“无法验证”，不得用模型自信度填补。

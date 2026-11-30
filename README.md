@@ -33,7 +33,7 @@
 
 | 问题类别 | 当前需要 | Skill |
 | --- | --- | --- |
-| 需求与设计 | 图解字段、公式或陌生方案，核验待确认选择 | [bridge-ai-knowledge-gaps](skills/bridge-ai-knowledge-gaps/SKILL.md) |
+| 需求与设计 | 解释字段、公式或陌生方案，明确阻塞原因与待决选择 | [bridge-ai-knowledge-gaps](skills/bridge-ai-knowledge-gaps/SKILL.md) |
 | 需求与设计 | 评审企业审批、OA/BPM 需求与原型 | [review-enterprise-workflow-design](skills/review-enterprise-workflow-design/SKILL.md) |
 | 需求与设计 | 编写需求与设计文档，选择业务层级图、交互图和 ER 图 | [evolve-design-docs](skills/evolve-design-docs/SKILL.md) |
 | 需求与设计 | 初始化项目文档目录、AI 入口与技术栈经验位置 | [initialize-project-docs](skills/initialize-project-docs/SKILL.md) |
@@ -57,7 +57,7 @@ Agent 只应加载与当前问题有关的最少内容。仓库经验提供判�
 flowchart LR
     Q{"当前任务是什么？"}
     Q --> A["需求与设计"]
-    A --> A1["解释陌生方案或需求细节<br/>bridge-ai-knowledge-gaps"]
+    A --> A1["解释陌生问题、说明阻塞与待决事项<br/>bridge-ai-knowledge-gaps"]
     A --> A2["评审企业审批设计<br/>review-enterprise-workflow-design"]
     A --> A3["业务结构与设计图<br/>evolve-design-docs"]
     A --> A8["初始化项目文档目录<br/>initialize-project-docs"]
