@@ -27,7 +27,9 @@ description: Assess whether a development session can feed aicoding (给 aicodin
 
 ## 用 Skill 检查 aicoding 自身
 
-显式维护或提交联动检查时，把 aicoding 当作当前项目。从有具体影响的问题出发，选读适用的已有或新修订 Skill，核对当前文档和实际入口。例如，按 [文档规范 Skill](../standardize-project-docs/SKILL.md#先分清内容的身份) 检查同一条操作规则是否由 README 和 Skill 各自维护，保留唯一权威位置，在入口留下必要摘要与链接。面向读者的必要摘要、Agent 路由和历史记录各有职责。
+用户明确要求复核 aicoding 自身时，直接按当前访问权限复核。只读模式下给出证据和建议。若同时询问会话养料，两项都回答。用户发起的复核可以独立开展，[每日整合检查](../../AGENTS.md#提交联动的每日整合检查)的触发条件与限流适用于提交联动检查。
+
+复核时，把 aicoding 当作当前项目。从有具体影响的问题出发，选读适用的已有或新修订 Skill，核对当前文档和实际入口。例如，按 [文档规范 Skill](../standardize-project-docs/SKILL.md#先分清内容的身份) 检查同一条操作规则是否由 README 和 Skill 各自维护，保留唯一权威位置，在入口留下必要摘要与链接。面向读者的必要摘要、Agent 路由和历史记录各有职责。
 
 分清发现指向哪里。若是本仓库入口、规则或引用写错了，直接提出对应的仓库修订；若实际用例揭示 Skill 本身的缺口，就带着反例回到上面的养料判断。提交联动检查发现超出本次授权范围的整合，只提出建议。
 

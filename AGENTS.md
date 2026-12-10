@@ -81,7 +81,7 @@
 
 ## Skill 沉淀提醒
 
-- 用户问“本次是否可以给 aicoding 提供养料？”时，读取 [aicoding-skill-curator](skills/aicoding-skill-curator/SKILL.md)，基于当前会话给出判断。“提供养料”的询问本身属于评估；写入授权按上文访问模式判断。
+- 用户问“本次是否可以给 aicoding 提供养料？”，或明确要求复核 aicoding 自身时，读取 [aicoding-skill-curator](skills/aicoding-skill-curator/SKILL.md)，按请求开展评估或复核。两种请求都可在只读模式下处理，写入授权按上文访问模式判断。
 - 当对话中形成了经过验证、可跨项目复用且会改变后续 AI 工作方式的方法时，读取同一个 Skill。先完成当前任务，再在自然收口点简短询问；未经用户同意，不自动创建或修改 Skill。
 
 ## 仓库 Skill 路由

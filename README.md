@@ -14,9 +14,9 @@
 
 把“aicoding”作为本经验库的简称。Agent 能访问本仓库时，先读取根目录 [AGENTS.md](AGENTS.md)，再按当前任务选择所需 Skill，不必通读全部文件。
 
-要让其他项目中的 Agent 识别“参考 aicoding”和“给 aicoding 提供养料”，在该 Agent 的全局或项目入口指令中设置一次短路由。可复制这段话：
+要让其他项目中的 Agent 识别“参考 aicoding”“给 aicoding 提供养料”和“复核 aicoding 自身”，在该 Agent 的全局或项目入口指令中设置一次短路由。可复制这段话：
 
-> 当我说“参考 aicoding”或问“本次是否可以给 aicoding 提供养料？”时，先在当前环境找 aicoding 仓库。没有就先执行 `mkdir -p ~/github`，再执行 `git clone git@github.com:KelvinFanXian/aicoding.git ~/github/aicoding`。已有且工作区干净就执行 `git -C ~/github/aicoding pull`。然后读仓库根目录的 `AGENTS.md`，按其中的入口继续。克隆或拉取失败时说明原因与当前可用版本。
+> 当我说“参考 aicoding”、问“本次是否可以给 aicoding 提供养料？”，或要求复核 aicoding 自身时，先在当前环境找 aicoding 仓库。没有就先执行 `mkdir -p ~/github`，再执行 `git clone git@github.com:KelvinFanXian/aicoding.git ~/github/aicoding`。已有且工作区干净就执行 `git -C ~/github/aicoding pull`。然后读仓库根目录的 `AGENTS.md`，按其中的入口继续。克隆或拉取失败时说明原因与当前可用版本。
 
 `~/github/aicoding` 是当前环境用户目录下的约定位置，云端与异机各自独立。只读使用和维护授权以 [访问模式](AGENTS.md#先判断访问模式) 为准。
 
@@ -101,7 +101,7 @@ flowchart LR
     D --> J["判断经验能否改变后续决定"]
     J -->|"证据充分且已授权"| U["修订、合并或新增 Skill"]
     U --> S
-    S -->|"用于自身维护"| R["复核 aicoding 的规则、入口和 Skill"]
+    S -->|"按请求或维护规则复核自身"| R["复核 aicoding 的规则、入口和 Skill"]
     R -->|"找到方法缺口和反例"| J
     R -->|"发现仓库自身问题且已授权"| F["修正仓库规则或入口"]
     F -->|"沿实际入口复核"| R
