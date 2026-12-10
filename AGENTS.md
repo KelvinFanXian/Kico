@@ -39,7 +39,7 @@
 
 - 不设置独立的定时任务。仅在经验库维护模式下，确有有效更新准备提交时，顺带检查一次仓库是否需要整合；没有新提交就不触发。
 - 检查前读取 `.local/maintenance/last-integration-check-date`。按 `Asia/Shanghai` 的自然日判断：记录为当天日期时直接跳过，否则执行检查；同一天最多检查一次。
-- 检查范围包括 `AGENTS.md`、`README.md` 与 `skills/`，重点识别重复规则、职责重叠、相互冲突、过时结论、过度拆分和可合并的 Skill。
+- 检查范围包括 `AGENTS.md`、`README.md` 与 `skills/`。本仓库也是相关 Skill 的使用场景：用适用的已有或新修订方法检查自身，重点识别重复规则、职责重叠、冲突、过时结论和过度拆分；具体判断与复核见 [aicoding-skill-curator](skills/aicoding-skill-curator/SKILL.md#用-skill-检查-aicoding-自身)。
 - 检查完成后把当天日期以 `YYYY-MM-DD` 写入上述本地文件。该记录只用于限流，必须留在 Git 忽略的 `.local/`。
 - 没有明确整合价值时保持安静并继续原提交；发现可复用且能降低维护成本的机会时，只提出简洁的整合申请，不未经批准自动整合，也不阻断本次已授权内容的正常提交。
 
@@ -81,9 +81,8 @@
 
 ## Skill 沉淀提醒
 
-- 当对话中形成了经过验证、可跨项目复用且会改变后续 AI 工作方式的方法时，读取并使用 `skills/aicoding-skill-curator/SKILL.md` 判断是否值得沉淀。
-- 先完成当前任务，再在自然收口点简短询问；未经用户同意，不自动创建或修改 Skill。
-- 一次性项目事实、临时猜想和普通经验文章不触发 Skill 提醒。
+- 用户问“本次是否可以给 aicoding 提供养料？”时，读取 [aicoding-skill-curator](skills/aicoding-skill-curator/SKILL.md)，基于当前会话给出判断。“提供养料”的询问本身属于评估；写入授权按上文访问模式判断。
+- 当对话中形成了经过验证、可跨项目复用且会改变后续 AI 工作方式的方法时，读取同一个 Skill。先完成当前任务，再在自然收口点简短询问；未经用户同意，不自动创建或修改 Skill。
 
 ## 仓库 Skill 路由
 
@@ -103,7 +102,7 @@
 - 对接数据同步、切换源接口，或调整记录标识与字段覆盖规则时，使用 `skills/verify-data-sync-contract/SKILL.md`，核验粒度、身份、字段归属、增量与退出路径。
 - 判断字段展示或派生值计算该改前端、接口还是业务逻辑，尤其快速修复时，使用 `skills/trace-data-change-path/SKILL.md`，沿实际调用链核验数据可达性，优先复用已验证的同口径实现。
 - 功能准备交测试，或需要把已确认缺陷积累为下一轮主动识别能力时，使用 `skills/review-cross-layer-bugs/SKILL.md`：按错误机制生长识别树，再用有独立预期的最小样本区分对错。
-- 维护模式下发现可跨项目复用、已经验证且会改变后续工作方式的方法时，使用 `skills/aicoding-skill-curator/SKILL.md` 判断是否值得沉淀；只读模式不得因此修改本仓库。
+- 评估会话养料、判断经验去向，或用现有方法复核 aicoding 自身时，使用 `skills/aicoding-skill-curator/SKILL.md`。
 
 ## 内容质量
 
