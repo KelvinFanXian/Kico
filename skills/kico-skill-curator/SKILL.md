@@ -1,11 +1,17 @@
 ---
 name: kico-skill-curator
-description: Assess reusable lessons from a development session (Kico吞噬 or 给 Kico 提供养料), review Kico itself (Kico自检), and put selected, validated lessons into the right Skill (Kico入库). Also use when a reusable method emerges from repeated corrections. Project-only findings and tentative ideas are not ready for inclusion.
+description: When the user says Kico吞噬, read the session where they issued the command and write its validated, reusable lessons directly into Kico. Use for read-only assessment when asked whether a session can feed Kico, for Kico自检 to review Kico, and for Kico入库 to write a specifically selected lesson. Also use when a reusable method emerges from repeated corrections.
 ---
 
 # Kico 经验维护
 
 依据当前会话或仓库维护中的证据，说明它会改变下一次的哪个决定。访问模式和写入授权以 [AGENTS.md](../../AGENTS.md#先判断访问模式) 为准。用户明确授权维护后，在授权范围内处理。
+
+## 吞噬当前会话
+
+收到 `Kico吞噬`，就在发出口令的会话里读取现有对话、验证结果和纠错经过。按下文筛选，直接将成熟经验归入 Kico 的对应 Skill，再按仓库规则检查并记录更新。无需用户再选归属或补一句 `Kico入库`。如果找不到合格经验，或现有 Skill 已覆盖，就说明原因。证据不足的发现留待验证。
+
+有合格经验时先完成安全的本地写入，再按 Kico 维护规则处理提交与同步。远端许可或状态无法确认时，保留本地改动并说明同步状态。只报告实际完成的写入、提交和推送。
 
 ## 判断会话里有没有养料
 
@@ -17,7 +23,7 @@ description: Assess reusable lessons from a development session (Kico吞噬 or �
 - 已有方法能处理该例，先查入口是否找得到、当时是否选用了它。入口漏掉触发场景就修入口；单次执行遗漏可直接反馈，不增加同义规则。
 - 多处实质重叠时，建议合并，保留各自会改变判断的差异。只有独立触发且现有 Skill 容纳不下的方法才新增 Skill。
 
-用户主动询问时，直接按证据回答。例如：
+用户只询问是否有养料时，直接按证据给出只读判断。例如：
 
 - **有养料**：以后遇到……时，先……，以免……。依据是……。建议修订……。
 - **有线索，待验证**：目前看到……，还需要用……区分两种解释。
