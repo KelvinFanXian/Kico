@@ -1,6 +1,6 @@
 # Kico
 
-一个持续演进的 AI 编程经验库，原名 aicoding。可以把 Kico 想成一株智慧树：真实的开发经历提供养料，经过验证的判断成为可复用的 Skill，反例和修订也会改变它的生长方向。
+一个持续演进的 AI 编程经验库。可以把 Kico 想成一株智慧树：真实的开发经历提供养料，经过验证的判断成为可复用的 Skill，反例和修订也会改变它的生长方向。
 
 第一基线：**信任有能力的模型，只提供会改变判断的关键经验。** 不堆常识和限制，也不把方法抽象到无法用于具体任务。新增内容应能说清“它避免了哪一种错误决定”；详见 [AGENTS.md](AGENTS.md#第一基线信任模型提供关键判断)。
 
@@ -16,13 +16,13 @@ Agent 能访问本仓库时，先读取根目录 [AGENTS.md](AGENTS.md)，再按
 
 要让其他项目中的 Agent 识别下面的两字口令和对应的自然说法，在该 Agent 的全局或项目入口指令中设置一次短路由。可复制这段话：
 
-> 当我用 Kico 的问策、应用、评审、吞噬、自检或入库口令，或用同义的自然说法（含旧名 aicoding）请求这些操作时，先在当前环境找经验库的副本。没有就先执行 `mkdir -p ~/github`，再执行 `git clone git@github.com:KelvinFanXian/aicoding.git ~/github/aicoding`。已有且工作区干净就执行 `git -C ~/github/aicoding pull`。然后读仓库根目录的 `AGENTS.md`，按其中的入口继续。克隆或拉取失败时说明原因与当前可用版本。
+> 当我用 Kico 的问策、应用、评审、吞噬、自检或入库口令，或用含 Kico 的同义说法请求这些操作时，先在当前环境找经验库的副本。没有就先执行 `mkdir -p ~/github`，再执行 `git clone git@github.com:KelvinFanXian/Kico.git ~/github/Kico`。已有且工作区干净就执行 `git -C ~/github/Kico pull`。然后读仓库根目录的 `AGENTS.md`，按其中的入口继续。克隆或拉取失败时说明原因与当前可用版本。
 
-`~/github/aicoding` 是当前环境用户目录下的约定位置，云端与异机各自独立。只读使用和维护授权以 [访问模式](AGENTS.md#先判断访问模式) 为准。
+`~/github/Kico` 是当前环境用户目录下的约定位置，云端与异机各自独立。只读使用和维护授权以 [访问模式](AGENTS.md#先判断访问模式) 为准。
 
 ### 两字口令
 
-用 `Kico` 加两字口令。当前会话里已经说清楚的主题可以省略。以 `aicoding` 开头的旧口令也可以继续使用。
+用 `Kico` 加两字口令。当前会话里已经说清楚的主题可以省略。
 
 | 怎么说 | 得到什么 |
 | --- | --- |
@@ -55,7 +55,7 @@ Agent 能访问本仓库时，先读取根目录 [AGENTS.md](AGENTS.md)，再按
 | 交测与验收 | 浏览器走查、原型覆盖统计与等待卡顿处理 | [run-ai-ui-walkthrough](skills/run-ai-ui-walkthrough/SKILL.md) |
 | 交测与验收 | 基于 AI 走查证据，引导开发人员理解业务并亲自验收 | [ai-guided-walkthrough](skills/ai-guided-walkthrough/SKILL.md) |
 | 交测与验收 | 建立多页面、多角色的人工验收进度清单 | [track-manual-ui-acceptance](skills/track-manual-ui-acceptance/SKILL.md) |
-| 经验维护 | 判断会话养料、修订 Skill、复核经验库自身 | [aicoding-skill-curator](skills/aicoding-skill-curator/SKILL.md) |
+| 经验维护 | 判断会话养料、修订 Skill、复核经验库自身 | [kico-skill-curator](skills/kico-skill-curator/SKILL.md) |
 
 Agent 只应加载与当前问题有关的最少内容。仓库经验提供判断框架，不能替代当前任务的正式需求、真实代码和验证结果。
 
@@ -83,7 +83,7 @@ flowchart LR
     D --> D3["引导开发人员业务验收<br/>ai-guided-walkthrough"]
     D --> D4["人工验收跟踪<br/>track-manual-ui-acceptance"]
     Q --> E["经验维护"]
-    E --> E1["判断养料与复核自身<br/>aicoding-skill-curator"]
+    E --> E1["判断养料与复核自身<br/>kico-skill-curator"]
 ```
 
 ## 内容原则
@@ -120,4 +120,4 @@ flowchart LR
     F -->|"沿实际入口复核"| R
 ```
 
-成长体现在下一次能识别或处理什么问题。例如，把过去修过的个案提炼为交测前可主动识别的一类错误，是一次可以验证的能力变化。日常变化和经验去向可在 [更新日志](CHANGELOG.md) 追溯。养料的判断和自我复核见 [经验维护 Skill](skills/aicoding-skill-curator/SKILL.md)，内容规范与公开边界见 [贡献规则](CONTRIBUTING.md)。
+成长体现在下一次能识别或处理什么问题。例如，把过去修过的个案提炼为交测前可主动识别的一类错误，是一次可以验证的能力变化。日常变化和经验去向可在 [更新日志](CHANGELOG.md) 追溯。养料的判断和自我复核见 [经验维护 Skill](skills/kico-skill-curator/SKILL.md)，内容规范与公开边界见 [贡献规则](CONTRIBUTING.md)。

@@ -1,6 +1,6 @@
 ---
-name: aicoding-skill-curator
-description: Assess reusable lessons from a development session (Kico吞噬 or 给 Kico 提供养料), review Kico itself (Kico自检), and put selected, validated lessons into the right Skill (Kico入库). Also use when a reusable method emerges from repeated corrections or a request uses the old name aicoding for one of these actions. Project-only findings and tentative ideas are not ready for inclusion.
+name: kico-skill-curator
+description: Assess reusable lessons from a development session (Kico吞噬 or 给 Kico 提供养料), review Kico itself (Kico自检), and put selected, validated lessons into the right Skill (Kico入库). Also use when a reusable method emerges from repeated corrections. Project-only findings and tentative ideas are not ready for inclusion.
 ---
 
 # Kico 经验维护

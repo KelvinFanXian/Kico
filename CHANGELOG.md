@@ -2,30 +2,36 @@
 
 记录经验的去向与实际变化：是新增 Skill，还是归纳到已有 Skill。具体工作方法以对应 Skill 为准，提交细节通过 Git 历史追溯。
 
+## 2026-12-11 · 切换到 Kico 仓库地址
+
+| 原内容或经验 | 处理方式 | 当前归属 | 本次吸收要点 |
+| --- | --- | --- | --- |
+| 口令名称已经更新，克隆路径和经验维护 Skill 仍沿用旧名 | **统一现有入口与标识** | [两字口令](README.md#两字口令)、[使用入口](AGENTS.md#kico-使用入口)、[经验维护 Skill](skills/kico-skill-curator/SKILL.md) | 仅用 Kico 作为口令前缀，统一克隆地址、本地目录和经验维护 Skill 标识 |
+
 ## 2026-12-11 · 更名为 Kico
 
 | 原内容或经验 | 处理方式 | 当前归属 | 本次吸收要点 |
 | --- | --- | --- | --- |
-| 经验库名称较长，日常口令需要更短的前缀 | **更新现有入口与 Skill** | [两字口令](README.md#两字口令)、[入口规则](AGENTS.md#kico-使用入口)、[经验维护 Skill](skills/aicoding-skill-curator/SKILL.md) | 公开名称与默认口令前缀统一为 Kico，旧名仍走同一套规则 |
+| 经验库名称较长，日常口令需要更短的前缀 | **更新现有入口与 Skill** | [两字口令](README.md#两字口令)、[入口规则](AGENTS.md#kico-使用入口)、[经验维护 Skill](skills/kico-skill-curator/SKILL.md) | 公开名称与默认口令前缀统一为 Kico，旧名仍走同一套规则 |
 
 ## 2026-12-11 · 登记两字口令
 
 | 原内容或经验 | 处理方式 | 当前归属 | 本次吸收要点 |
 | --- | --- | --- | --- |
-| 开发各阶段需要简短且能区分交付与权限的调用方式 | **修改现有入口与 Skill** | [两字口令](README.md#两字口令)、[入口规则](AGENTS.md#kico-使用入口)、[经验维护 Skill](skills/aicoding-skill-curator/SKILL.md) | 登记问策、应用、评审、吞噬、自检、入库，保留原有自然说法，按明确指代与证据判断是否入库 |
+| 开发各阶段需要简短且能区分交付与权限的调用方式 | **修改现有入口与 Skill** | [两字口令](README.md#两字口令)、[入口规则](AGENTS.md#kico-使用入口)、[经验维护 Skill](skills/kico-skill-curator/SKILL.md) | 登记问策、应用、评审、吞噬、自检、入库，保留原有自然说法，按明确指代与证据判断是否入库 |
 
 ## 2026-12-10 · 补齐只读自检入口
 
 | 原内容或经验 | 处理方式 | 当前归属 | 本次吸收要点 |
 | --- | --- | --- | --- |
-| 会话收尾同时请求养料评估和自检，原自检说明只列了维护与提交联动 | **修订已有 Skill** | [自我复核](skills/aicoding-skill-curator/SKILL.md#用-skill-检查自身) | 明确按用户请求独立开展只读自检，两项同时请求时分别回答，写入仍按访问权限判断 |
+| 会话收尾同时请求养料评估和自检，原自检说明只列了维护与提交联动 | **修订已有 Skill** | [自我复核](skills/kico-skill-curator/SKILL.md#用-skill-检查自身) | 明确按用户请求独立开展只读自检，两项同时请求时分别回答，写入仍按访问权限判断 |
 
 ## 2026-12-10 · 会话养料与经验库的自我修订
 
 | 原内容或经验 | 处理方式 | 当前归属 | 本次吸收要点 |
 | --- | --- | --- | --- |
-| 开发会话收尾需要一个可直接调用的经验判断入口 | **增强已有 Skill** | [aicoding-skill-curator](skills/aicoding-skill-curator/SKILL.md#判断会话里有没有养料) | 依据证据区分可沉淀、待验证和无候选；已有方法覆盖时先查入口或使用情况，按下次要改变的决定选择修订、合并或新增 |
-| 仓库维护发现的重复与冲突，可用仓库已有方法判断其归属 | **修改现有方法** | [整合检查](AGENTS.md#提交联动的每日整合检查)、[自我复核](skills/aicoding-skill-curator/SKILL.md#用-skill-检查自身) | 以本仓库为应用场景沿真实入口复核；区分仓库文档问题与 Skill 的通用缺口，修正来源并保留可追溯的历史 |
+| 开发会话收尾需要一个可直接调用的经验判断入口 | **增强已有 Skill** | [kico-skill-curator](skills/kico-skill-curator/SKILL.md#判断会话里有没有养料) | 依据证据区分可沉淀、待验证和无候选；已有方法覆盖时先查入口或使用情况，按下次要改变的决定选择修订、合并或新增 |
+| 仓库维护发现的重复与冲突，可用仓库已有方法判断其归属 | **修改现有方法** | [整合检查](AGENTS.md#提交联动的每日整合检查)、[自我复核](skills/kico-skill-curator/SKILL.md#用-skill-检查自身) | 以本仓库为应用场景沿真实入口复核；区分仓库文档问题与 Skill 的通用缺口，修正来源并保留可追溯的历史 |
 | README 与协作规则重复展开访问条件 | **收敛现有入口** | [README](README.md#给-agent-的入口)、[访问模式](AGENTS.md#先判断访问模式) | README 提供任务与收尾口令的发现路径，访问条件集中由 AGENTS.md 维护 |
 
 ## 2026-11-30 · 持续任务的进展、阻塞和决策沟通
@@ -120,7 +126,7 @@
 | 启动 Skill 的“慢动作”反面清单重复正面方法，且并行阈值过细 | **修订已有 Skill** | [start-unfamiliar-project-fast](skills/start-unfamiliar-project-fast/SKILL.md) | 保留预检、归因、低成本探针与并行判断，删除重复清单和固定秒数 |
 | 设计文档 Skill 末尾的 Skill 维护条款与交付自检重复正文及仓库规则 | **修订已有 Skill** | [evolve-design-docs](skills/evolve-design-docs/SKILL.md) | 保留人读优先、ER 建模、图文分工和文档职责，移除重复的元规则与检查清单 |
 | 本地 Debug Skill 的优先级样例可能覆盖项目既有口径 | **修订已有 Skill** | [run-local-debug-loop](skills/run-local-debug-loop/SKILL.md) | 明确优先沿用项目已有约定，P0–P3 仅作为无约定时的参考 |
-| Skill 沉淀规则仍要求每次同步已改成示意关系的 README 图 | **修订已有 Skill** | [aicoding-skill-curator](skills/aicoding-skill-curator/SKILL.md) | 描述和总纲索引保持同步；关系图仅在涉及该场景时更新 |
+| Skill 沉淀规则仍要求每次同步已改成示意关系的 README 图 | **修订已有 Skill** | [kico-skill-curator](skills/kico-skill-curator/SKILL.md) | 描述和总纲索引保持同步；关系图仅在涉及该场景时更新 |
 
 ## 2026-10-20 · 收敛 AI 浏览器走查的等待卡顿处理
 
@@ -138,7 +144,7 @@
 
 | 原内容或经验 | 处理方式 | 当前归属 | 本次吸收要点 |
 | --- | --- | --- | --- |
-| 面向优秀模型的经验应提升判断，而非扩大规则面积或过度抽象 | **修改现有方法** | [AGENTS.md](AGENTS.md#第一基线信任模型提供关键判断)、[README.md](README.md)；具体 Skill 沉淀方法仍见 [aicoding-skill-curator](skills/aicoding-skill-curator/SKILL.md) | 新增内容须能指出它避免的具体错误决定；优先保留关键判断与区分性例子，不堆通用提醒或冗余限制 |
+| 面向优秀模型的经验应提升判断，而非扩大规则面积或过度抽象 | **修改现有方法** | [AGENTS.md](AGENTS.md#第一基线信任模型提供关键判断)、[README.md](README.md)；具体 Skill 沉淀方法仍见 [kico-skill-curator](skills/kico-skill-curator/SKILL.md) | 新增内容须能指出它避免的具体错误决定；优先保留关键判断与区分性例子，不堆通用提醒或冗余限制 |
 
 ## 2026-10-20 · 改按测试工程师的缺陷清单提炼交测方向
 
@@ -176,7 +182,7 @@ README 的全部“使用入口”统一为可点击的 Skill 名称，直接链
 | 原笔记《ER 优先的文档演进方法》 | **归纳到已有 Skill** | [evolve-design-docs](skills/evolve-design-docs/SKILL.md) | 先概念 ER 再逻辑设计；对象生命周期与唯一性；事实归属、决策回写、图文分工和进度与设计分开 |
 | 原笔记《从需求讨论收敛到开发基线》中的建模判断 | **归纳到已有 Skill** | [evolve-design-docs](skills/evolve-design-docs/SKILL.md) | 人工停用与上级状态分别保存；历史快照与当前主数据区分；多个修改入口共享冲突基准 |
 | 同篇笔记中的需求收口与分阶段实施方法 | **归纳到已有 Skill** | [converge-requirement-docs](skills/converge-requirement-docs/SKILL.md) | 完整状态与局部变更先定口径；直通与审批共用生效逻辑；按模型、规则与冲突处理判断能否进入开发 |
-| 整理后经验难以找到、压缩丢失判断依据 | **更新已有 Skill** | [aicoding-skill-curator](skills/aicoding-skill-curator/SKILL.md) | 整合时保留触发场景、依据、反例和边界，并同步描述、总纲索引与路由图 |
+| 整理后经验难以找到、压缩丢失判断依据 | **更新已有 Skill** | [kico-skill-curator](skills/kico-skill-curator/SKILL.md) | 整合时保留触发场景、依据、反例和边界，并同步描述、总纲索引与路由图 |
 
 `bridge-ai-knowledge-gaps` 原有的数据链路段落改为指向新 Skill；README 能力索引、Mermaid 路由图与 AGENTS 路由均增加“按数据链路决定改动落点”的入口。新增本日志，后续有效更新同步记录内容去向。
 
