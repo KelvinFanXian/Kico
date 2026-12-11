@@ -14,11 +14,24 @@
 
 把“aicoding”作为本经验库的简称。Agent 能访问本仓库时，先读取根目录 [AGENTS.md](AGENTS.md)，再按当前任务选择所需 Skill，不必通读全部文件。
 
-要让其他项目中的 Agent 识别“参考 aicoding”“给 aicoding 提供养料”和“复核 aicoding 自身”，在该 Agent 的全局或项目入口指令中设置一次短路由。可复制这段话：
+要让其他项目中的 Agent 识别下面的两字口令和对应的自然说法，在该 Agent 的全局或项目入口指令中设置一次短路由。可复制这段话：
 
-> 当我说“参考 aicoding”、问“本次是否可以给 aicoding 提供养料？”，或要求复核 aicoding 自身时，先在当前环境找 aicoding 仓库。没有就先执行 `mkdir -p ~/github`，再执行 `git clone git@github.com:KelvinFanXian/aicoding.git ~/github/aicoding`。已有且工作区干净就执行 `git -C ~/github/aicoding pull`。然后读仓库根目录的 `AGENTS.md`，按其中的入口继续。克隆或拉取失败时说明原因与当前可用版本。
+> 当我用 aicoding 的问策、应用、评审、吞噬、自检或入库口令，或用同义说法请求这些操作时，先在当前环境找 aicoding 仓库。没有就先执行 `mkdir -p ~/github`，再执行 `git clone git@github.com:KelvinFanXian/aicoding.git ~/github/aicoding`。已有且工作区干净就执行 `git -C ~/github/aicoding pull`。然后读仓库根目录的 `AGENTS.md`，按其中的入口继续。克隆或拉取失败时说明原因与当前可用版本。
 
 `~/github/aicoding` 是当前环境用户目录下的约定位置，云端与异机各自独立。只读使用和维护授权以 [访问模式](AGENTS.md#先判断访问模式) 为准。
+
+### 两字口令
+
+用 `aicoding` 加两字口令。当前会话里已经说清楚的主题可以省略。
+
+| 怎么说 | 得到什么 |
+| --- | --- |
+| `aicoding问策：换上游接口前，哪些判断最容易漏？` | 相关经验、适用条件和验证办法。 |
+| `aicoding应用：沿数据链路查一下这个字段为什么没显示。` | 把已有方法用到当前任务。也可以说“参考 aicoding，帮我查这个字段”。 |
+| `aicoding评审：这个同步方案在哪些情况下会漏数据？` | 有证据的评审发现和建议。 |
+| `aicoding吞噬` | 判断本次会话有没有可沉淀的经验，以及该去哪里。 |
+| `aicoding自检：这条规则是不是在两个地方各维护了一遍？` | 只读复核 aicoding 自身，给出证据和建议。 |
+| `aicoding入库：把这条已验证的经验补进文档规范 Skill。` | 按维护规则把指定的成熟经验写入 aicoding。 |
 
 ### 按当前问题选 Skill
 
@@ -93,7 +106,7 @@ scripts/     内容安全与质量检查
 
 ## 养料与成长
 
-开发会话收尾时可以问：**本次是否可以给 aicoding 提供养料？** Agent 会说明发现了什么、下次遇到什么情形会改变哪个判断，以及是否值得补进已有 Skill。一次反例也可能让旧方法得到修正。
+开发会话收尾时，`aicoding吞噬` 和“本次是否可以给 aicoding 提供养料？”走同一套判断。一次反例也可能让旧方法得到修正。
 
 ```mermaid
 flowchart LR

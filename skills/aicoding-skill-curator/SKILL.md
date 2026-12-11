@@ -1,6 +1,6 @@
 ---
 name: aicoding-skill-curator
-description: Assess whether a development session can feed aicoding (给 aicoding 提供养料), distill validated methods into the right Skill, and apply relevant Skills to review aicoding itself. Also use when a reusable method emerges from repeated corrections; project-only findings and tentative ideas are not ready for inclusion.
+description: Assess reusable lessons from a development session (aicoding吞噬 or 给 aicoding 提供养料), review aicoding itself (aicoding自检), and put selected, validated lessons into the right Skill (aicoding入库). Also use when a reusable method emerges from repeated corrections; project-only findings and tentative ideas are not ready for inclusion.
 ---
 
 # Aicoding Skill Curator
@@ -32,6 +32,10 @@ description: Assess whether a development session can feed aicoding (给 aicodin
 复核时，把 aicoding 当作当前项目。从有具体影响的问题出发，选读适用的已有或新修订 Skill，核对当前文档和实际入口。例如，按 [文档规范 Skill](../standardize-project-docs/SKILL.md#先分清内容的身份) 检查同一条操作规则是否由 README 和 Skill 各自维护，保留唯一权威位置，在入口留下必要摘要与链接。面向读者的必要摘要、Agent 路由和历史记录各有职责。
 
 分清发现指向哪里。若是本仓库入口、规则或引用写错了，直接提出对应的仓库修订；若实际用例揭示 Skill 本身的缺口，就带着反例回到上面的养料判断。提交联动检查发现超出本次授权范围的整合，只提出建议。
+
+## 入库
+
+收到 `aicoding入库` 后，核对用户指的是哪条经验，当前会话里有明确指代时直接沿用。只有符合上文证据与复用条件的经验才写入。指代不清时先确认，证据不足时说明还缺什么验证。
 
 ## 更新后验证
 
