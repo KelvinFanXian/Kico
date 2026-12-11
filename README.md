@@ -42,6 +42,7 @@ Agent 能访问本仓库时，先读取根目录 [AGENTS.md](AGENTS.md)，再按
 | 需求与设计 | 解释字段、公式或陌生方案，明确阻塞原因与待决选择 | [bridge-ai-knowledge-gaps](skills/bridge-ai-knowledge-gaps/SKILL.md) |
 | 需求与设计 | 评审企业审批、OA/BPM 需求与原型 | [review-enterprise-workflow-design](skills/review-enterprise-workflow-design/SKILL.md) |
 | 需求与设计 | 编写需求与设计文档，选择业务层级图、交互图和 ER 图 | [evolve-design-docs](skills/evolve-design-docs/SKILL.md) |
+| 需求与设计 | 精简桌面 App 界面，核对操作反馈、动画与恢复位置 | [refine-desktop-interactions](skills/refine-desktop-interactions/SKILL.md) |
 | 需求与设计 | 初始化项目文档目录、AI 入口与技术栈经验位置 | [initialize-project-docs](skills/initialize-project-docs/SKILL.md) |
 | 需求与设计 | 规范项目文档编号、登记处、本地测试资料与归档 | [standardize-project-docs](skills/standardize-project-docs/SKILL.md) |
 | 需求与设计 | 评审新增表、字段与数据库迁移的必要性和范围 | [review-persistence-schema](skills/review-persistence-schema/SKILL.md) |
@@ -66,6 +67,7 @@ flowchart LR
     A --> A1["解释陌生问题、说明阻塞与待决事项<br/>bridge-ai-knowledge-gaps"]
     A --> A2["评审企业审批设计<br/>review-enterprise-workflow-design"]
     A --> A3["业务结构与设计图<br/>evolve-design-docs"]
+    A --> A9["桌面界面与操作反馈<br/>refine-desktop-interactions"]
     A --> A8["初始化项目文档目录<br/>initialize-project-docs"]
     A --> A7["编号、归属与本地测试<br/>standardize-project-docs"]
     A --> A6["评审表与字段变更<br/>review-persistence-schema"]

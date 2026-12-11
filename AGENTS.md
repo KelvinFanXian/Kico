@@ -98,6 +98,7 @@
 - 接手陌生项目并被要求尽快启动、编译或进入首个可观察页面时，使用 `skills/start-unfamiliar-project-fast/SKILL.md`，先做环境预检和批量诊断，再用最低成本探针逐级验证。
 - 评审国内企业审批、OA/BPM 的需求或原型，尤其需要识别概念混维、低代码痕迹和无真实场景的平台功能时，使用 `skills/review-enterprise-workflow-design/SKILL.md`。
 - 创建、评审、重组或持续演进需求与软件设计文档时，使用 `skills/evolve-design-docs/SKILL.md`，按读者问题选择业务层级图、概念或逻辑 ER、页面交互图等视图，保持设计基线聚焦当前结论。
+- 精简或评审桌面 App 的键盘编辑、窗口拖动、可逆动画或启动恢复时，使用 `skills/refine-desktop-interactions/SKILL.md`，核对用户依赖的操作线索与实际交互结果。
 - 在项目文档根目录建立或补齐 `docs/`、`debug/`、`concept/`、`ai/` 入口、本地配置忽略规则及按实际技术栈分开的项目经验时，使用 `skills/initialize-project-docs/SKILL.md`；它负责结构与经验归位，不替代项目事实核实和文档治理。
 - 建立项目文档规范，或调整跨文档编号、本地测试资料、登记处、当前基线与归档关系时，使用 `skills/standardize-project-docs/SKILL.md`，按已登记类别发号；需要新码时先核对含义与旧号冲突并注册，再保证每项事实只有一个当前权威位置。
 - 准备新增或调整数据库表、字段、迁移，或复核重复存储与设计整改范围时，使用 `skills/review-persistence-schema/SKILL.md`，先判断事实归属、独立生命周期和已确认的实施边界。
