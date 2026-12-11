@@ -1,9 +1,9 @@
 ---
 name: aicoding-skill-curator
-description: Assess reusable lessons from a development session (aicoding吞噬 or 给 aicoding 提供养料), review aicoding itself (aicoding自检), and put selected, validated lessons into the right Skill (aicoding入库). Also use when a reusable method emerges from repeated corrections; project-only findings and tentative ideas are not ready for inclusion.
+description: Assess reusable lessons from a development session (Kico吞噬 or 给 Kico 提供养料), review Kico itself (Kico自检), and put selected, validated lessons into the right Skill (Kico入库). Also use when a reusable method emerges from repeated corrections or a request uses the old name aicoding for one of these actions. Project-only findings and tentative ideas are not ready for inclusion.
 ---
 
-# Aicoding Skill Curator
+# Kico 经验维护
 
 依据当前会话或仓库维护中的证据，说明它会改变下一次的哪个决定。访问模式和写入授权以 [AGENTS.md](../../AGENTS.md#先判断访问模式) 为准。用户明确授权维护后，在授权范围内处理。
 
@@ -25,17 +25,17 @@ description: Assess reusable lessons from a development session (aicoding吞噬 
 
 由 Agent 主动提醒时，在任务自然收口处提示一次成熟候选。相近发现合并说明，用户已拒绝或暂不处理就不反复提醒。
 
-## 用 Skill 检查 aicoding 自身
+## 用 Skill 检查自身
 
-用户明确要求复核 aicoding 自身时，直接按当前访问权限复核。只读模式下给出证据和建议。若同时询问会话养料，两项都回答。用户发起的复核可以独立开展，[每日整合检查](../../AGENTS.md#提交联动的每日整合检查)的触发条件与限流适用于提交联动检查。
+用户明确要求复核 Kico 自身时，直接按当前访问权限复核。只读模式下给出证据和建议。若同时询问会话养料，两项都回答。用户发起的复核可以独立开展，[每日整合检查](../../AGENTS.md#提交联动的每日整合检查)的触发条件与限流适用于提交联动检查。
 
-复核时，把 aicoding 当作当前项目。从有具体影响的问题出发，选读适用的已有或新修订 Skill，核对当前文档和实际入口。例如，按 [文档规范 Skill](../standardize-project-docs/SKILL.md#先分清内容的身份) 检查同一条操作规则是否由 README 和 Skill 各自维护，保留唯一权威位置，在入口留下必要摘要与链接。面向读者的必要摘要、Agent 路由和历史记录各有职责。
+复核时，把 Kico 当作当前项目。从有具体影响的问题出发，选读适用的已有或新修订 Skill，核对当前文档和实际入口。例如，按 [文档规范 Skill](../standardize-project-docs/SKILL.md#先分清内容的身份) 检查同一条操作规则是否由 README 和 Skill 各自维护，保留唯一权威位置，在入口留下必要摘要与链接。面向读者的必要摘要、Agent 路由和历史记录各有职责。
 
 分清发现指向哪里。若是本仓库入口、规则或引用写错了，直接提出对应的仓库修订；若实际用例揭示 Skill 本身的缺口，就带着反例回到上面的养料判断。提交联动检查发现超出本次授权范围的整合，只提出建议。
 
 ## 入库
 
-收到 `aicoding入库` 后，核对用户指的是哪条经验，当前会话里有明确指代时直接沿用。只有符合上文证据与复用条件的经验才写入。指代不清时先确认，证据不足时说明还缺什么验证。
+收到 `Kico入库` 后，核对用户指的是哪条经验，当前会话里有明确指代时直接沿用。只有符合上文证据与复用条件的经验才写入。指代不清时先确认，证据不足时说明还缺什么验证。
 
 ## 更新后验证
 
