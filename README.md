@@ -42,7 +42,7 @@ Agent 能访问本仓库时，先读取根目录 [AGENTS.md](AGENTS.md)，再按
 | 需求与设计 | 解释字段、公式或陌生方案，明确阻塞原因与待决选择 | [bridge-ai-knowledge-gaps](skills/bridge-ai-knowledge-gaps/SKILL.md) |
 | 需求与设计 | 评审企业审批、OA/BPM 需求与原型 | [review-enterprise-workflow-design](skills/review-enterprise-workflow-design/SKILL.md) |
 | 需求与设计 | 编写需求与设计文档，选择业务层级图、交互图和 ER 图 | [evolve-design-docs](skills/evolve-design-docs/SKILL.md) |
-| 需求与设计 | 精简桌面 App 界面，核对操作反馈、动画与恢复位置 | [refine-desktop-interactions](skills/refine-desktop-interactions/SKILL.md) |
+| 需求与设计 | 设计或精简桌面 App 界面，核对键盘导航、排版、状态反馈与位置恢复 | [refine-desktop-interactions](skills/refine-desktop-interactions/SKILL.md) |
 | 需求与设计 | 初始化项目文档目录、AI 入口与技术栈经验位置 | [initialize-project-docs](skills/initialize-project-docs/SKILL.md) |
 | 需求与设计 | 规范项目文档编号、登记处、本地测试资料与归档 | [standardize-project-docs](skills/standardize-project-docs/SKILL.md) |
 | 需求与设计 | 评审新增表、字段与数据库迁移的必要性和范围 | [review-persistence-schema](skills/review-persistence-schema/SKILL.md) |
