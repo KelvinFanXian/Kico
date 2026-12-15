@@ -1,0 +1,4 @@
+interface:
+  display_name: "核实技术结论"
+  short_description: "用一个可复查的样本解释陌生字段、技术结论和待决的业务取舍"
+  default_prompt: "请用 $bridge-ai-knowledge-gaps 核验这个技术建议，用一个样本说明依据和需要我判断的取舍。"

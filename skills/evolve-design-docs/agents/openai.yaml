@@ -1,0 +1,4 @@
+interface:
+  display_name: "编写需求与设计"
+  short_description: "按读者的问题选择业务层级图、概念与逻辑 ER 或交互视图"
+  default_prompt: "请用 $evolve-design-docs 梳理这份设计，选一张图说明最容易误解的业务关系。"
