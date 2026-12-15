@@ -51,7 +51,7 @@
 | 解释陌生技术、验证结论、说明阻塞或业务取舍 | [bridge-ai-knowledge-gaps](skills/bridge-ai-knowledge-gaps/SKILL.md) |
 | 核验外部评审意见或缺陷报告的预期、归因与建议 | [evaluate-external-review](skills/evaluate-external-review/SKILL.md) |
 | 审查企业审批、OA/BPM 原型中的概念混淆与平台范围 | [review-enterprise-workflow-design](skills/review-enterprise-workflow-design/SKILL.md) |
-| 设计或精简桌面 App 的布局、键盘导航、窗口交互与状态反馈 | [refine-desktop-interactions](skills/refine-desktop-interactions/SKILL.md) |
+| 设计或精简桌面 App 的布局、常规快捷键、键盘导航、窗口交互与状态反馈 | [refine-desktop-interactions](skills/refine-desktop-interactions/SKILL.md) |
 | 初始化或补齐项目文档目录、忽略规则及技术栈经验入口 | [initialize-project-docs](skills/initialize-project-docs/SKILL.md) |
 | 规范状态跟踪首图、编号、登记处、测试资料、当前基线与归档的关系 | [standardize-project-docs](skills/standardize-project-docs/SKILL.md) |
 | 组织需求与设计内容，选择业务层级图、概念或逻辑 ER、页面视图 | [evolve-design-docs](skills/evolve-design-docs/SKILL.md) |

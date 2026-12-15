@@ -42,12 +42,13 @@ flowchart LR
     B -->|"收到评审意见"| E["核对现象、预期与归因"]
     C -->|"审批流程"| F["分清谁办理、谁只收通知"]
     C -->|"桌面交互"| G["精简后能否认出操作目标"]
+    C -->|"桌面快捷键"| H["常用操作能否用键盘完成"]
     classDef default fill:#f1f5fa,stroke:#90a5be,color:#203650
     classDef method fill:#e6f4ee,stroke:#398467,color:#173f33
-    class D,E,F,G method
+    class D,E,F,G,H method
 ```
 
-[解释技术结论](skills/bridge-ai-knowledge-gaps/SKILL.md) · [核验外部意见](skills/evaluate-external-review/SKILL.md) · [评审审批流程](skills/review-enterprise-workflow-design/SKILL.md) · [打磨桌面交互](skills/refine-desktop-interactions/SKILL.md)
+[解释技术结论](skills/bridge-ai-knowledge-gaps/SKILL.md) · [核验外部意见](skills/evaluate-external-review/SKILL.md) · [评审审批流程](skills/review-enterprise-workflow-design/SKILL.md) · [打磨桌面交互](skills/refine-desktop-interactions/SKILL.md) · [桌面程序基本要求与常规快捷键](skills/refine-desktop-interactions/SKILL.md#桌面程序基本要求与常规快捷键)
 
 ### 项目文档
 
