@@ -54,7 +54,7 @@
 | 设计或精简桌面 App 的布局、常规快捷键、键盘导航、窗口交互与状态反馈 | [refine-desktop-interactions](skills/refine-desktop-interactions/SKILL.md) |
 | 初始化或补齐项目文档目录、忽略规则及技术栈经验入口 | [initialize-project-docs](skills/initialize-project-docs/SKILL.md) |
 | 规范状态跟踪首图、编号、登记处、测试资料、当前基线与归档的关系 | [standardize-project-docs](skills/standardize-project-docs/SKILL.md) |
-| 组织需求与设计内容，选择业务层级图、概念或逻辑 ER、页面视图 | [evolve-design-docs](skills/evolve-design-docs/SKILL.md) |
+| 组织需求与设计内容，画术语概念图帮助记忆，或选择业务层级图、概念或逻辑 ER、页面视图 | [evolve-design-docs](skills/evolve-design-docs/SKILL.md) |
 | 清理讨论残留，检查规则联动并判断能否进入开发 | [converge-requirement-docs](skills/converge-requirement-docs/SKILL.md) |
 | 启动陌生项目，取得首次构建或运行证据 | [start-unfamiliar-project-fast](skills/start-unfamiliar-project-fast/SKILL.md) |
 | 保持本地联调可用，连续处理和复验缺陷 | [run-local-debug-loop](skills/run-local-debug-loop/SKILL.md) |

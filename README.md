@@ -62,14 +62,16 @@ flowchart LR
     C --> G["统一编号与登记处"]
     A -->|"跟踪进度"| J["看不出卡在哪里"]
     J --> K["先画状态与依赖，再列证据"]
+    A -->|"学习术语"| L["相似概念容易混淆"]
+    L --> M["按关系分组，换场景回忆"]
     D --> H["画清归属、关系与流程"]
     E --> I["收敛到已确认的规则"]
     classDef default fill:#f1f5fa,stroke:#90a5be,color:#203650
     classDef method fill:#e6f4ee,stroke:#398467,color:#173f33
-    class F,G,H,I,K method
+    class F,G,H,I,K,M method
 ```
 
-[初始化目录](skills/initialize-project-docs/SKILL.md) · [统一文档规范](skills/standardize-project-docs/SKILL.md) · [状态跟踪首图](skills/standardize-project-docs/SKILL.md#状态跟踪首图) · [编写需求与设计](skills/evolve-design-docs/SKILL.md) · [收敛开发基线](skills/converge-requirement-docs/SKILL.md)
+[初始化目录](skills/initialize-project-docs/SKILL.md) · [统一文档规范](skills/standardize-project-docs/SKILL.md) · [状态跟踪首图](skills/standardize-project-docs/SKILL.md#状态跟踪首图) · [编写需求与设计](skills/evolve-design-docs/SKILL.md) · [用概念图记术语](skills/evolve-design-docs/SKILL.md#用概念图帮助回忆术语) · [收敛开发基线](skills/converge-requirement-docs/SKILL.md)
 
 ### 开发与联调
 
