@@ -1,6 +1,6 @@
 ---
 name: evolve-design-docs
-description: 创建、评审和演进需求与软件设计文档，或用概念图组织便于记忆的领域术语。适用于梳理业务层级、绘制概念与逻辑 ER 图、将表名与中文名分行显示、选择 Mermaid 视图、解释状态与接口约束。讨论结束后清理旧口径用 converge-requirement-docs，跨文档编号和归档用 standardize-project-docs。
+description: 创建、评审和演进需求与软件设计文档，或用概念图组织便于记忆的领域术语。适用于梳理业务层级、绘制概念与逻辑 ER 图、设置双行表头和关键字段中文注释、选择 Mermaid 视图、解释状态与接口约束。讨论结束后清理旧口径用 converge-requirement-docs，跨文档编号和归档用 standardize-project-docs。
 ---
 
 # 按读者的问题组织设计
@@ -25,21 +25,28 @@ description: 创建、评审和演进需求与软件设计文档，或用概念�
 
 ## ER 图表名与中文名分行
 
-ER 图展示数据表时，每个表头**第一行写物理表名，第二行写对应的中文业务名**，让读者能直接对照代码和业务含义。概念 ER 图尚未确定表名时，直接用中文实体名，不臆造物理表名。
+ER 图展示数据表时，每个表头**第一行写物理表名，第二行写对应的中文业务名**。在 Mermaid 的实体显示别名中用 `<br/>` 换行，关系连线仍引用原表名。概念 ER 图尚未确定表名时，直接用中文实体名，不臆造物理表名。
+
+## ER 图关键字段的中文注释
+
+**用于标识对象、关联表或判断业务结果的关键字段都要写中文注释。** 保留物理字段名和已有的 `PK`、`FK`、`UK` 标记，在字段行末用双引号写明已核实的业务含义。主外键说明标识或引用哪个对象，状态、金额、日期等字段注明具体口径。
 
 ```mermaid
 erDiagram
     library_card["library_card<br/>借阅证"] {
-        bigint id PK
+        bigint id PK "借阅证内部标识"
+        string card_no UK "借阅证号"
     }
     loan_record["loan_record<br/>借阅记录"] {
-        bigint id PK
-        bigint card_id FK
+        bigint id PK "借阅记录标识"
+        bigint card_id FK "借阅证内部标识"
+        date due_date "应还日期"
+        date returned_on "实际归还日期"
     }
     library_card ||..o{ loan_record : "对应"
 ```
 
-在 Mermaid 的实体显示别名中用 `<br/>` 换行，关系连线仍引用原表名。用目标阅读器预览，确认中文在表头内另起一行，且连线两端的表与外键对应。
+用目标阅读器预览，核对双行表头、注释所在行和连线。此例中 `loan_record.card_id` 关联 `library_card.id`。若把它也注释成“借阅证号”，读者就可能误用 `card_no` 关联。
 
 ## 用概念图帮助回忆术语
 
