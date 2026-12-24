@@ -2,6 +2,10 @@
 
 记录经验的去向与实际变化：是新增 Skill，还是归纳到已有 Skill。具体工作方法以对应 Skill 为准，提交细节通过 Git 历史追溯。
 
+## 2026-12-24 · 判断阶段完成与增量漏项
+
+[状态跟踪首图](skills/standardize-project-docs/SKILL.md#状态跟踪首图)先回答约定范围是否完成，区分实现和验证。[同步契约](skills/verify-data-sync-contract/SKILL.md#再核三条路径)补充新增与已有记录的对照，以及跨窗口停用的查询验证。
+
 ## 2026-12-24 · 按需求规模整理开发文档
 
 修订[开发交接](skills/converge-requirement-docs/SKILL.md#从需求整理到开发交接)，简单需求默认保留需求与设计，区分常规推理和需要追溯的取舍。[文档规范](skills/standardize-project-docs/SKILL.md#状态跟踪首图)明确修改历史与正文的顺序，简单进度可用表格跟踪。[修改历史](skills/standardize-project-docs/SKILL.md#何时更新修改历史)按业务影响升版，同一轮变更合并记录。共用查询与脚本用法归入[共用参考文档](skills/standardize-project-docs/SKILL.md#先分清内容的身份)。
