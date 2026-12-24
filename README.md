@@ -61,14 +61,14 @@ flowchart LR
     B --> F["补齐目录和索引"]
     C --> G["统一编号与登记处"]
     A -->|"跟踪进度"| J["看不出卡在哪里"]
-    J --> K["先画状态与依赖，再列证据"]
+    J --> K["简单列状态，复杂画依赖"]
     A -->|"学习术语"| L["相似概念容易混淆"]
     L --> M["按关系分组，换场景回忆"]
     D --> H["画清归属、关系与流程"]
     A -->|"读 ER 图"| N["表和关键字段表示什么？"]
     N --> O["library_card<br/>借阅证"]
     N --> P["card_no　借阅证号"]
-    E --> I["分开需求、设计与决策记录"]
+    E --> I["精简基线，按需记决策"]
     classDef default fill:#f1f5fa,stroke:#90a5be,color:#203650
     classDef method fill:#e6f4ee,stroke:#398467,color:#173f33
     class F,G,H,I,K,M,O,P method

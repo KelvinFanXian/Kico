@@ -53,9 +53,9 @@
 | 审查企业审批、OA/BPM 原型中的概念混淆与平台范围 | [review-enterprise-workflow-design](skills/review-enterprise-workflow-design/SKILL.md) |
 | 设计或精简桌面 App 的布局、常规快捷键、键盘导航、窗口交互与状态反馈 | [refine-desktop-interactions](skills/refine-desktop-interactions/SKILL.md) |
 | 初始化或补齐项目文档目录、忽略规则及技术栈经验入口 | [initialize-project-docs](skills/initialize-project-docs/SKILL.md) |
-| 规范状态跟踪首图、编号、登记处、测试资料、当前基线与归档的关系 | [standardize-project-docs](skills/standardize-project-docs/SKILL.md) |
+| 规范修改历史位置、状态跟踪首图、编号、登记处、测试资料、当前基线与归档的关系 | [standardize-project-docs](skills/standardize-project-docs/SKILL.md) |
 | 组织需求与设计内容，用概念图记术语，选用业务层级图、概念或逻辑 ER 图（双行表头、关键字段中文注释）、页面视图 | [evolve-design-docs](skills/evolve-design-docs/SKILL.md) |
-| 按序整理需求基线、设计基线与决策记录，清理旧口径并判断能否进入开发 | [converge-requirement-docs](skills/converge-requirement-docs/SKILL.md) |
+| 精简需求与设计基线、清理旧口径，判断能否编码及是否需要单独记录决策 | [converge-requirement-docs](skills/converge-requirement-docs/SKILL.md) |
 | 启动陌生项目，取得首次构建或运行证据 | [start-unfamiliar-project-fast](skills/start-unfamiliar-project-fast/SKILL.md) |
 | 保持本地联调可用，连续处理和复验缺陷 | [run-local-debug-loop](skills/run-local-debug-loop/SKILL.md) |
 | 沿真实调用链决定字段展示、计算该改哪一层 | [trace-data-change-path](skills/trace-data-change-path/SKILL.md) |
