@@ -74,7 +74,7 @@ flowchart LR
     class F,G,H,I,K,M,O,P method
 ```
 
-[初始化目录](skills/initialize-project-docs/SKILL.md) · [统一文档规范](skills/standardize-project-docs/SKILL.md) · [状态跟踪首图](skills/standardize-project-docs/SKILL.md#状态跟踪首图) · [编写需求与设计](skills/evolve-design-docs/SKILL.md) · [ER 图双行表头](skills/evolve-design-docs/SKILL.md#er-图表名与中文名分行) · [关键字段中文注释](skills/evolve-design-docs/SKILL.md#er-图关键字段的中文注释) · [用概念图记术语](skills/evolve-design-docs/SKILL.md#用概念图帮助回忆术语) · [收敛开发基线](skills/converge-requirement-docs/SKILL.md) · [开发交接文档格式](skills/converge-requirement-docs/SKILL.md#从需求整理到开发交接)
+[初始化目录](skills/initialize-project-docs/SKILL.md) · [统一文档规范](skills/standardize-project-docs/SKILL.md) · [何时更新修改历史](skills/standardize-project-docs/SKILL.md#何时更新修改历史) · [状态跟踪首图](skills/standardize-project-docs/SKILL.md#状态跟踪首图) · [编写需求与设计](skills/evolve-design-docs/SKILL.md) · [ER 图双行表头](skills/evolve-design-docs/SKILL.md#er-图表名与中文名分行) · [关键字段中文注释](skills/evolve-design-docs/SKILL.md#er-图关键字段的中文注释) · [用概念图记术语](skills/evolve-design-docs/SKILL.md#用概念图帮助回忆术语) · [收敛开发基线](skills/converge-requirement-docs/SKILL.md) · [开发交接文档格式](skills/converge-requirement-docs/SKILL.md#从需求整理到开发交接)
 
 ### 开发与联调
 

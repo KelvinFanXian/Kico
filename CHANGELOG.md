@@ -4,7 +4,7 @@
 
 ## 2026-12-24 · 按需求规模整理开发文档
 
-修订[开发交接](skills/converge-requirement-docs/SKILL.md#从需求整理到开发交接)，简单需求默认保留需求与设计，区分常规推理和需要追溯的取舍。[文档规范](skills/standardize-project-docs/SKILL.md#状态跟踪首图)明确修改历史与正文的顺序，简单进度可用表格跟踪。
+修订[开发交接](skills/converge-requirement-docs/SKILL.md#从需求整理到开发交接)，简单需求默认保留需求与设计，区分常规推理和需要追溯的取舍。[文档规范](skills/standardize-project-docs/SKILL.md#状态跟踪首图)明确修改历史与正文的顺序，简单进度可用表格跟踪。[修改历史](skills/standardize-project-docs/SKILL.md#何时更新修改历史)按业务影响升版，同一轮变更合并记录。共用查询与脚本用法归入[共用参考文档](skills/standardize-project-docs/SKILL.md#先分清内容的身份)。
 
 ## 2026-12-22 · ER 图关键字段补充中文注释
 
