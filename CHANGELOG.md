@@ -2,6 +2,10 @@
 
 记录经验的去向与实际变化：是新增 Skill，还是归纳到已有 Skill。具体工作方法以对应 Skill 为准，提交细节通过 Git 历史追溯。
 
+## 2026-12-31 · 验证菜单授权与局部隐藏
+
+[浏览器走查](skills/run-ai-ui-walkthrough/SKILL.md#菜单授权与局部隐藏)补充如何选择能触发明细加载的样本，分别核对菜单授权、页面显示和请求行为，避免空样本造成误判。
+
 ## 2026-12-24 · 判断阶段完成与增量漏项
 
 [状态跟踪首图](skills/standardize-project-docs/SKILL.md#状态跟踪首图)先回答约定范围是否完成，区分实现和验证。[同步契约](skills/verify-data-sync-contract/SKILL.md#再核三条路径)补充新增与已有记录的对照，以及跨窗口停用的查询验证。

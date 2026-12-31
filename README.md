@@ -112,7 +112,7 @@ flowchart LR
     class F,G observed
 ```
 
-[交测前自查](skills/review-cross-layer-bugs/SKILL.md) · [浏览器走查](skills/run-ai-ui-walkthrough/SKILL.md) · [引导开发者验收](skills/ai-guided-walkthrough/SKILL.md) · [跟踪人工进度](skills/track-manual-ui-acceptance/SKILL.md)
+[交测前自查](skills/review-cross-layer-bugs/SKILL.md) · [浏览器走查](skills/run-ai-ui-walkthrough/SKILL.md) · [菜单授权与局部隐藏](skills/run-ai-ui-walkthrough/SKILL.md#菜单授权与局部隐藏) · [引导开发者验收](skills/ai-guided-walkthrough/SKILL.md) · [跟踪人工进度](skills/track-manual-ui-acceptance/SKILL.md)
 
 开头那个问题，用[桌面交互的状态反馈](skills/refine-desktop-interactions/SKILL.md#状态反馈与布局)判断界面该显示什么，再用[任务完成后不动键鼠的验收用例](skills/review-cross-layer-bugs/SKILL.md#async-result-first-render)检查首次显示与后续替换。
 

@@ -62,7 +62,7 @@
 | 核验新增表、字段、重复存储与迁移边界 | [review-persistence-schema](skills/review-persistence-schema/SKILL.md) |
 | 同步换源、标识切换、字段覆盖、增量与退出规则 | [verify-data-sync-contract](skills/verify-data-sync-contract/SKILL.md) |
 | 交测前自查，提炼已确认缺陷的识别方法与样本 | [review-cross-layer-bugs](skills/review-cross-layer-bugs/SKILL.md) |
-| Agent 操作浏览器、核对原型覆盖或排查走查卡顿 | [run-ai-ui-walkthrough](skills/run-ai-ui-walkthrough/SKILL.md) |
+| Agent 操作浏览器、验证菜单授权与局部隐藏、核对原型覆盖或排查走查卡顿 | [run-ai-ui-walkthrough](skills/run-ai-ui-walkthrough/SKILL.md) |
 | 基于走查证据带开发人员理解和亲验代表性业务场景 | [ai-guided-walkthrough](skills/ai-guided-walkthrough/SKILL.md) |
 | 按模块和角色记录人工验收及受影响项的复验进度 | [track-manual-ui-acceptance](skills/track-manual-ui-acceptance/SKILL.md) |
 | 评估养料、修订 Skill 或复核 Kico 自身 | [kico-skill-curator](skills/kico-skill-curator/SKILL.md) |
